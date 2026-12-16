@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Moneta\Infrastructure\Navigation;
+namespace Foresi\Moneta\Integration\Ui\Navigation;
 
 use Foresi\Identity\Application\OwnerCheck;
 use Foresi\Instance\Application\InstanceClock;
@@ -15,7 +15,7 @@ use Foresi\Moneta\Application\MonetaAccounts;
 use Foresi\Moneta\Application\MonetaConnections;
 use Foresi\Moneta\Domain\ConnectionState;
 use Foresi\Moneta\Domain\MonetaAccount;
-use Foresi\Moneta\Infrastructure\Controller\MonetaController;
+use Foresi\Moneta\Integration\Ui\Controller\MonetaController;
 use Foresi\Ui\Contract\Notice\ShellNotice;
 use Foresi\Ui\Contract\Notice\ShellNoticeProvider;
 use Psr\Clock\ClockInterface;

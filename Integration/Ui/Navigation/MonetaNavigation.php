@@ -6,10 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Moneta\Infrastructure\Navigation;
+namespace Foresi\Moneta\Integration\Ui\Navigation;
 
 use Foresi\Identity\Application\OwnerCheck;
-use Foresi\Moneta\Infrastructure\Controller\MonetaController;
+use Foresi\Moneta\Integration\Ui\Controller\MonetaController;
 use Foresi\Ui\Contract\Navigation\CoreNavigationAreas;
 use Foresi\Ui\Contract\Navigation\NavigationArea;
 use Foresi\Ui\Contract\Navigation\NavigationItem;

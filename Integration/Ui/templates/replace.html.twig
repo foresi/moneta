@@ -14,7 +14,7 @@
 
 {% block dialog_body %}
     <form method="post" id="moneta-form" action="{{ path('app_moneta_replace', {id: connection.id}) }}" class="grid gap-4" novalidate>
-        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Moneta\\Infrastructure\\Controller\\MonetaController::TOKEN')) }}">
+        <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Moneta\\Integration\\Ui\\Controller\\MonetaController::TOKEN')) }}">
 
         {% if errors.form is defined %}
             <twig:Ui:Alert tone="error" tabindex="-1" data-error-summary :autofocus="true">{{ errors.form }}</twig:Ui:Alert>

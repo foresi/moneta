@@ -39,7 +39,7 @@
                         <form method="post" action="{{ connection.disconnectUrl }}" class="m-0" data-controller="confirm-submit" data-action="submit->confirm-submit#ask"
                             data-confirm-title="{{ connection.confirm.title }}" data-confirm-text="{{ connection.confirm.text }}"
                             data-confirm-accept="{{ connection.confirm.accept }}" data-confirm-cancel="{{ connection.confirm.cancel }}" data-confirm-tone="danger">
-                            <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Moneta\\Infrastructure\\Controller\\MonetaController::TOKEN')) }}">
+                            <input type="hidden" name="_token" value="{{ csrf_token(constant('Foresi\\Moneta\\Integration\\Ui\\Controller\\MonetaController::TOKEN')) }}">
                             <twig:Ui:Button type="submit" size="sm" icon="x">{{ 'moneta.action.disconnect'|trans }}</twig:Ui:Button>
                         </form>
                     </twig:block>

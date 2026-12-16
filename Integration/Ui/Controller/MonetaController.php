@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Moneta\Infrastructure\Controller;
+namespace Foresi\Moneta\Integration\Ui\Controller;
 
 use Foresi\Identity\Application\OwnerCheck;
 use Foresi\Instance\Application\InstanceClock;
@@ -19,6 +19,7 @@ use Foresi\Moneta\Application\MonetaRefused;
 use Foresi\Moneta\Domain\ConnectionState;
 use Foresi\Moneta\Domain\MonetaAccount;
 use Foresi\Moneta\Domain\MonetaConnection;
+use Foresi\Moneta\Infrastructure\Mail\MonetaWarningMailer;
 use Foresi\Party\Application\FirmBankAccounts;
 use Foresi\Party\Domain\FirmBankAccount;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
@@ -41,7 +42,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
  */
 final class MonetaController extends AbstractController
 {
-    public const string ROUTE = 'app_moneta';
+    public const string ROUTE = MonetaWarningMailer::SETTINGS_ROUTE;
     public const string TOKEN = 'moneta';
 
     /**
